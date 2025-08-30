@@ -1,0 +1,24 @@
+.worker-dashboard-page { padding: 40px 20px; }
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+.dashboard-card {
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-color);
+}
+.dashboard-card .card-icon {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+.dashboard-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.dashboard-card p {
+  color: var(--text-color-light);
+}

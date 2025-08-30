@@ -1,0 +1,48 @@
+.worker-management-page { padding: 40px 20px; }
+.worker-management-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.worker-table-container { padding: 0; }
+.worker-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.worker-table th, .worker-table td {
+  padding: 15px 20px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+.worker-table thead {
+  background-color: var(--surface-color);
+}
+.worker-table th {
+  font-weight: 600;
+  color: var(--text-color-light);
+}
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.status-on-duty { background-color: #d4edda; color: #155724; }
+.status-off-duty { background-color: #f8d7da; color: #721c24; }
+.btn-action {
+  background: none;
+  border: 1px solid var(--border-color);
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+.btn-action:hover {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
