@@ -1,8 +1,0 @@
-/* Add to a new CSS file */
-.notifications-page { padding: 40px 20px; }
-.notifications-list { max-width: 800px; margin: 0 auto; }
-.notification-item { display: flex; align-items: flex-start; gap: 20px; margin-bottom: 15px; }
-.notification-item.unread { border-left: 4px solid var(--primary-color); }
-.notification-icon { font-size: 1.5rem; color: var(--primary-color); margin-top: 5px; }
-.notification-content p { margin-bottom: 5px; font-weight: 500; }
-.notification-content small { color: var(--text-color-light); }
